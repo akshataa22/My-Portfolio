@@ -1,10 +1,10 @@
 import { ArrowUp } from "lucide-react";
-import { GithubIcon, LinkedinIcon, TwitterIcon } from "@/components/icons/BrandIcons";
+import { GithubIcon, InstagramIcon, LinkedinIcon, TwitterIcon } from "@/components/icons/BrandIcons";
 import { HandwrittenNote } from "@/components/ui/HandwrittenNote";
 import { navItems, profile } from "@/data/profile";
 
 export function FooterSection() {
-  const { linkedin, github, twitter } = profile.socials;
+  const { linkedin, github, twitter, instagram } = profile.socials;
 
   return (
     <footer className="border-t border-line bg-surface">
@@ -71,6 +71,17 @@ export function FooterSection() {
                 className="grid size-10 place-items-center rounded-full border border-line text-ink transition-colors hover:border-ink"
               >
                 <TwitterIcon className="size-4" />
+              </a>
+            </li>
+            <li>
+              <a
+                href={instagram.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${instagram.label} profile`}
+                className="grid size-10 place-items-center rounded-full border border-line text-ink transition-colors hover:border-ink"
+              >
+                <InstagramIcon className="size-4" />
               </a>
             </li>
           </ul>

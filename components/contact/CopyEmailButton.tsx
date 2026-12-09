@@ -22,18 +22,23 @@ export function CopyEmailButton({ email }: { email: string }) {
   }
 
   return (
-    <div className="flex flex-wrap items-center gap-3">
+    <div className="flex min-w-0 items-center gap-1.5">
+      <a href={`mailto:${email}`} className="truncate underline decoration-line underline-offset-4 hover:decoration-ink">
+        {email}
+      </a>
       <button
         type="button"
         onClick={copyEmail}
-        className="inline-flex items-center gap-3 rounded-full bg-ink px-6 py-4 text-left font-medium text-background transition-transform hover:-translate-y-0.5 md:text-lg"
+        aria-label={hasCopied ? "Email copied" : "Copy email address"}
+        className="inline-flex size-7 shrink-0 items-center justify-center rounded-full text-muted hover:bg-surface hover:text-ink"
       >
-        {hasCopied ? <Check className="size-5" aria-hidden /> : <Copy className="size-5" aria-hidden />}
-        <span className="break-all">{email}</span>
+        {hasCopied ? <Check className="size-4" aria-hidden /> : <Copy className="size-4" aria-hidden />}
       </button>
-      <p role="status" className="font-hand text-xl text-sage">
-        {hasCopied ? "copied! talk soon ✨" : ""}
-      </p>
+      {hasCopied ? (
+        <p role="status" className="shrink-0 font-hand text-base text-sage">
+          copied
+        </p>
+      ) : null}
     </div>
   );
 }

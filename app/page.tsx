@@ -23,7 +23,12 @@ const personJsonLd = {
   email: `mailto:${profile.email}`,
   url: siteUrl,
   address: { "@type": "PostalAddress", addressLocality: "Mumbai", addressCountry: "IN" },
-  sameAs: [profile.socials.linkedin.href, profile.socials.github.href, profile.socials.twitter.href],
+  sameAs: [
+    profile.socials.linkedin.href,
+    profile.socials.github.href,
+    profile.socials.twitter.href,
+    profile.socials.instagram.href,
+  ],
 };
 
 export default function HomePage() {

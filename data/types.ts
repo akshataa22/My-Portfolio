@@ -8,7 +8,6 @@ export type Profile = {
   name: string;
   firstName: string;
   role: string;
-  location: string;
   timeZone: string;
   email: string;
   phone: string;
@@ -20,6 +19,7 @@ export type Profile = {
     linkedin: SocialLink;
     github: SocialLink;
     twitter: SocialLink;
+    instagram: SocialLink;
   };
 };
 
@@ -35,7 +35,7 @@ export type ImpactStat = {
   context: string;
 };
 
-export type ProjectCategory = "Fintech" | "EdTech" | "Commerce";
+export type ProjectCategory = "Fintech" | "EdTech" | "Commerce" | "Notes";
 
 export type Project = {
   slug: string;
@@ -60,7 +60,12 @@ export type ExperienceEntry = {
   highlights: string[];
 };
 
-export type SkillCategory = "Frontend" | "Backend" | "Databases" | "Tools" | "Testing";
+export type SkillCategory =
+  | "Frontend"
+  | "Backend"
+  | "Databases"
+  | "Tools"
+  | "Testing";
 
 export type Skill = {
   name: string;
@@ -85,7 +90,10 @@ export type Testimonial = {
   role: string;
 };
 
-export type Polaroid = { caption: string } & ({ image: { src: string; alt: string } } | { emoji: string });
+export type Polaroid = { caption: string } & (
+  | { image: { src: string; alt: string } }
+  | { emoji: string }
+);
 
 export type Education = {
   institution: string;

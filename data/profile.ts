@@ -4,7 +4,6 @@ export const profile: Profile = {
   name: "Akshata Dhanawade",
   firstName: "Akshata",
   role: "Full Stack Engineer",
-  location: "Mumbai, India",
   timeZone: "Asia/Kolkata",
   email: "dhanawadeakshata53@gmail.com",
   phone: "+91-8082777595",
@@ -13,7 +12,7 @@ export const profile: Profile = {
     "I turn complex business requirements into reliable, easy-to-use software. Full Stack Engineer with 3+ years of building scalable, secure, responsive apps across fintech, ed-tech and e-commerce. Strong in React, Next.js, Java and Spring Boot, with AI-powered dashboards and integrations like Stripe and WhatsApp.",
   bio: [
     "I started with Java and Spring Boot at BridgeLabz, fell for React along the way, and now I happily live on both sides of the API. Today I build ExCore at Fable Fintech, where every button might move real money, so I care a lot about approvals, permissions and the boring details that keep things safe.",
-    "I love turning messy business rules into clean, typed systems, and I'm at my best on small teams where I can own a feature from database table to pixel. Off the keyboard, you'll find me planning the next trip or playing games with teammates.",
+    "I love turning messy business rules into clean, typed systems, and I'm at my best on small teams where I can own a feature from database table to pixel. Off the keyboard, you'll find me chasing mountain views, planning the next trip, or having late-night idea sessions over coffee.",
   ],
   taglines: [
     "I build fintech dashboards that make numbers feel friendly.",
@@ -36,6 +35,11 @@ export const profile: Profile = {
       label: "Twitter",
       href: "https://x.com/akshatairl",
       handle: "@akshatairl",
+    },
+    instagram: {
+      label: "Instagram",
+      href: "https://www.instagram.com/akshataaa_22/",
+      handle: "@akshataaa_22",
     },
   },
 };

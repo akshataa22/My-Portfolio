@@ -10,7 +10,7 @@ export function ProjectsSection() {
         id="work-heading"
         eyebrow="sneak peek of my work"
         title="Selected work"
-        description="Production platforms I've helped build across fintech, ed-tech and commerce. Tap “how I built it” for the nerdy bits."
+        description="Full-stack products across fintech, ed-tech, commerce and notes. Tap “how I built it” for the nerdy bits."
       />
       <ProjectsGallery projects={projects} categories={projectCategories} />
     </SectionContainer>

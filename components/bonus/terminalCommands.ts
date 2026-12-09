@@ -47,6 +47,7 @@ const commandHandlers: Record<string, (args: string[]) => string> = {
       `linkedin  ${profile.socials.linkedin.href}`,
       `github    ${profile.socials.github.href}`,
       `twitter   ${profile.socials.twitter.href}`,
+      `instagram ${profile.socials.instagram.href}`,
     ].join("\n"),
   coffee: () => "☕ brewing…\n   ( (\n    ) )\n  ........\n  |      |]\n  \\      /\n   `----'\nEnjoy! +10 productivity.",
   ls: () => Object.keys(fileSystem).join("   "),

@@ -11,6 +11,7 @@ const previewBackgrounds: Record<ProjectCategory, string> = {
   Fintech: "bg-sage/20",
   EdTech: "bg-sky/20",
   Commerce: "bg-coffee/25",
+  Notes: "bg-accent/15",
 };
 
 export function ProjectCard({ project }: { project: Project }) {
@@ -61,6 +62,17 @@ export function ProjectCard({ project }: { project: Project }) {
             </li>
           ))}
         </ul>
+
+        {project.href ? (
+          <a
+            href={project.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="self-start font-mono text-xs text-muted underline decoration-line underline-offset-4 hover:text-ink"
+          >
+            view on GitHub
+          </a>
+        ) : null}
 
         <button
           type="button"

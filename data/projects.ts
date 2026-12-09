@@ -1,6 +1,6 @@
 import type { Project, ProjectCategory } from "./types";
 
-export const projectCategories: ProjectCategory[] = ["Fintech", "EdTech", "Commerce"];
+export const projectCategories: ProjectCategory[] = ["Fintech", "EdTech", "Commerce", "Notes"];
 
 export const projects: Project[] = [
   {
@@ -69,5 +69,23 @@ export const projects: Project[] = [
       "Listing pages render on the server, so filters arrive with data instead of a spinner.",
       "RBAC guards live in one place and wrap both routes and actions.",
     ],
+  },
+  {
+    slug: "fundoo-notes",
+    title: "Fundoo Notes",
+    tagline: "A Google Keep-style notes app for writing, labeling and reminding yourself later.",
+    category: "Notes",
+    emoji: "📝",
+    stack: ["React.js", "Material UI", "Spring Boot", "Spring Security", "MySQL"],
+    highlights: [
+      "Create, pin, archive and trash notes, then group them with labels and reminders.",
+      "Sign-up and login, with each account seeing only its own notes.",
+    ],
+    buildNotes: [
+      "Spring Security and JWT guard the note APIs, and the signed-in email decides which notes come back.",
+      "Labels, reminders and trash live in their own services, so the note API stays on create, update and search.",
+      "The React app calls those APIs with Axios, and Material UI draws the note cards.",
+    ],
+    href: "https://github.com/akshataa22/Fundoo-Application",
   },
 ];
