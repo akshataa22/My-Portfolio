@@ -4,6 +4,7 @@ export const profile: Profile = {
   name: "Akshata Dhanawade",
   firstName: "Akshata",
   role: "Full Stack Engineer",
+  location: "Mumbai",
   timeZone: "Asia/Kolkata",
   email: "dhanawadeakshata53@gmail.com",
   phone: "+91-8082777595",

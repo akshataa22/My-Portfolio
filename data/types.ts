@@ -8,6 +8,7 @@ export type Profile = {
   name: string;
   firstName: string;
   role: string;
+  location: string;
   timeZone: string;
   email: string;
   phone: string;
