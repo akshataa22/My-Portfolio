@@ -1,0 +1,4 @@
+{
+  "installCommand": "sh scripts/vercel-npm.sh npm install",
+  "buildCommand": "sh scripts/vercel-npm.sh npm run build"
+}

@@ -109,8 +109,3 @@ export type Place = {
   latitude: number;
   longitude: number;
 };
-
-export type BucketListItem = {
-  label: string;
-  isDone: boolean;
-};

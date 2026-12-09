@@ -1,4 +1,4 @@
-import type { BucketListItem, NowPlayingTrack, Place, Polaroid } from "./types";
+import type { NowPlayingTrack, Place, Polaroid } from "./types";
 
 export const polaroids: Polaroid[] = [
   {
@@ -27,6 +27,7 @@ export const aboutFacts: string[] = [
   "Will refactor your CSS for fun",
   "Coffee first, code second",
   "Beginner guitarist",
+  "I once fixed a production bug from a train in Mumbai local.",
 ];
 
 export const nowPlaying: NowPlayingTrack = {
@@ -65,25 +66,32 @@ export const places: Place[] = [
     latitude: 18.64,
     longitude: 72.87,
   },
-];
-
-export const bucketList: BucketListItem[] = [
-  { label: "Play Drums", isDone: true },
-  { label: "Learn swimming", isDone: true },
-  { label: "Travel in flight", isDone: false },
-  { label: "Solo trip", isDone: false },
-  { label: "Go bungee jumping", isDone: true },
-  { label: "Contribute to open source", isDone: false },
-  { label: "See the northern lights", isDone: false },
-  { label: "Build my own portfolio", isDone: true },
-  { label: "Learn to play the guitar", isDone: false },
-];
-
-export const funFacts: string[] = [
-  "I've written more maker-checker flows than birthday cards.",
-  "My first program printed my name 100 times. I was very proud.",
-  "I name my Git branches like movie sequels.",
-  "I can tell a MySQL query is slow just by the silence.",
-  "I once fixed a production bug from a train in Mumbai local.",
-  "Dark mode by night, cream mode by day. Balance.",
+  {
+    name: "Mussoorie",
+    emoji: "🏔️",
+    memory: "Mall Road fog and a hill-station morning.",
+    latitude: 30.46,
+    longitude: 78.07,
+  },
+  {
+    name: "Chopta",
+    emoji: "🌲",
+    memory: "Trekked through the meadows and pine trees.",
+    latitude: 30.49,
+    longitude: 79.04,
+  },
+  {
+    name: "Auli",
+    emoji: "❄️",
+    memory: "Snow, ski slopes and a view that didn't fit in one photo.",
+    latitude: 30.53,
+    longitude: 79.57,
+  },
+  {
+    name: "Rishikesh",
+    emoji: "🛶",
+    memory: "River rafting and evening aarti by the Ganga.",
+    latitude: 30.09,
+    longitude: 78.27,
+  },
 ];
